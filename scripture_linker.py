@@ -82,4 +82,3 @@ class Linker(HTMLParser):
     def handle_charref(self,name):self.parts.append('&#'+name+';')
     def handle_decl(self,text):self.parts.append('<!'+text+'>')
     def handle_comment(self,text):self.parts.append('<!--'+text+'-->')
-

@@ -65,7 +65,7 @@
  }
  $$('[data-style]').forEach(b=>b.onclick=()=>save(b.dataset.style));$('#annotation-save-note').onclick=()=>save('note');$('#annotation-close').onclick=hideToolbar;
  function renderNotebook(){
-  const scope=$('#notebook-scope').value,q=$('#notebook-search').value.trim().toLowerCase();const rows=records.filter(r=>(scope==='all'||r.page===page)&&(!q||(r.quote+' '+r.note+' '+r.title).toLowerCase().includes(q))).slice().reverse();
+  const style=$('#notebook-style')?.value||'all',scope=$('#notebook-scope').value,q=$('#notebook-search').value.trim().toLowerCase();const rows=records.filter(r=>(style==='all'||r.style===style)&&(scope==='all'||r.page===page)&&(!q||(r.quote+' '+r.note+' '+r.title).toLowerCase().includes(q))).slice().reverse();
   $('#notebook-summary').textContent=`共 ${records.length} 条笔记 · 当前显示 ${rows.length} 条`;
   const list=$('#notebook-list');list.replaceChildren();if(!rows.length){list.innerHTML='<div class="notes-empty">✧<h3>读到心里，也记在这里</h3><p>在正文划选文字，选择底纹、字体或线条；也可开启标记模式后点按整段。</p></div>';return}
   rows.forEach(r=>{const article=document.createElement('article');article.className='saved-note';article.innerHTML=`<small>${escape(r.title)} · <span class="note-type type-${r.style}">${escape({yellow:'核心',green:'应用',blue:'经文',rose:'难点',underline:'实线',dashed:'虚线',bold:'加粗',block:'区块',note:'旁注'}[r.style])}</span></small><blockquote>${escape(r.quote)}</blockquote>${r.note?'<p class="saved-note-text">'+escape(r.note)+'</p>':''}<div><button data-jump>定位原文 ↗</button><button data-delete aria-label="删除这条笔记">移除</button></div>`;
@@ -75,7 +75,7 @@
    article.querySelector('[data-delete]').onclick=()=>{records=records.filter(x=>x.id!==r.id);put(KEY,records);renderBlock(r.block);renderNotebook();toast('已移除此条标记。')};list.append(article)
   })
  }
- function openNotebook(){lastFocused=document.activeElement;hideToolbar();closeDock();$('#study-notebook').classList.add('open');$('#study-notebook').inert=false;$('#notebook-shade').hidden=false;body.classList.add('notebook-open');renderNotebook();$('#notebook-close').focus()}
+ function openNotebook(){if(!$('#notebook-style')){const label=document.createElement('label');label.textContent='标记类别';const select=document.createElement('select');select.id='notebook-style';for(const [value,name] of Object.entries({all:'全部类别',yellow:'核心',green:'应用',blue:'经文',rose:'难点',underline:'实线',dashed:'虚线',bold:'加粗',block:'区块',note:'旁注'})){const option=document.createElement('option');option.value=value;option.textContent=name;select.append(option)}select.onchange=renderNotebook;label.append(select);$('#study-notebook .notebook-filters').append(label)}lastFocused=document.activeElement;hideToolbar();closeDock();$('#study-notebook').classList.add('open');$('#study-notebook').inert=false;$('#notebook-shade').hidden=false;body.classList.add('notebook-open');renderNotebook();$('#notebook-close').focus()}
  function closeNotebook(){$('#study-notebook').classList.remove('open');$('#study-notebook').inert=true;$('#notebook-shade').hidden=true;body.classList.remove('notebook-open');lastFocused?.focus?.()}
  $$('[data-open-notebook]').forEach(b=>b.onclick=openNotebook);$('#annotation-notebook').onclick=openNotebook;$('#notebook-close').onclick=closeNotebook;$('#notebook-shade').onclick=closeNotebook;$('#notebook-search').oninput=renderNotebook;$('#notebook-scope').onchange=renderNotebook;
  function download(name,content,type){const url=URL.createObjectURL(new Blob([content],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)}

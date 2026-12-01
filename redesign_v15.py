@@ -48,6 +48,6 @@ def redesign(out):
    for text in list(heading.find_all(string=True,recursive=False)):
     clean=''.join(c for c in str(text) if not (0x1F000<=ord(c)<=0x1FFFF or ord(c) in (0xFE0F,0x2726,0x271D,0x26EA,0x2693,0x2696)))
     text.replace_with(clean.strip())
-  soup.head.append(soup.new_tag('link',attrs={'rel':'stylesheet','href':'design-v15.css?v=20261201.5'}))
-  soup.body.append(soup.new_tag('script',attrs={'src':'design-v15.js?v=20261201.5','defer':''}))
+  soup.head.append(soup.new_tag('link',attrs={'rel':'stylesheet','href':'design-v15.css?v=20261201.6'}))
+  soup.body.append(soup.new_tag('script',attrs={'src':'design-v15.js?v=20261201.6','defer':''}))
   page.write_text(str(soup),encoding='utf8')

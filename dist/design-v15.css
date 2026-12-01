@@ -6,3 +6,5 @@ body{line-height:1.85;text-rendering:optimizeLegibility}h1,h2,h3,h4{font-family:
 @media print{.learning-path,.stage-intro{break-inside:avoid}.recall-panel{display:none}.card,.doctrine,.culture-card,.timeline article{content-visibility:visible}}
 
 .edition-v15{background:var(--bg)!important}.hero-stats strong{font-family:inherit;font-size:1.6rem;font-weight:650}.reader .notice{box-shadow:none}
+
+.edition-v15 .card,.edition-v15 .doctrine,.edition-v15 .culture-card,.edition-v15 .timeline article,.edition-v15 section{content-visibility:visible!important;contain-intrinsic-size:none!important}

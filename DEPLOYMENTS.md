@@ -1,3 +1,12 @@
+# v1.4.0 · 2026-12-01 · GTstudy
+
+本次是在原GTstudy v1.3（bff9a09）基础上增量修改，不是GROK页面迁移。六份净读#reading正文逐字与v1.3比较保持一致。GROK本轮错误目标的修改仅存在本机，已恢复；远程仍为9e2efb9d7e592a23baead89edbc8f548d087b7ed，无本轮推送。
+
+新增五模式记忆地图、目录分级、半透明单列导航与笔记类别筛选。保留GTstudy原地图、解读、经文卡、标注存储和独立净读页。净读来源说明移至页底。python verify.py和node verify-notes.cjs通过。320、390、768、1440宽度检查主页宽度无横向溢出；导航六按钮x坐标相同。模式回忆/图谱已实际切换，控制台未见错误。完整矩阵交互测试曾因工具超时中断，未将其冒称全项通过。
+
+Vercel构建依赖补齐后状态Ready。最终三平台匿名HTTP文件校验42/42通过，记录见DEPLOYMENT-CHECK-v1.4.json。正式Vercel页面目录二级展开17/17，一级收起0/17，实际点击验证通过。
+恢复标签v1.4.0-20261201；先前v1.3.0-20261130保留。
+
 # v1.3.0 · 2026-11-30
 
 公开地址见README。九个HTML页面、scripture.js、scripture.css、maps.js、study.js、study.css 在三个平台匿名HTTP读取均200且与本地一致：42/42。记录见DEPLOYMENT-CHECK-v1.3.json。

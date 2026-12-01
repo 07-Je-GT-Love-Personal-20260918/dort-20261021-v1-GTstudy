@@ -12,7 +12,7 @@ BOOKS = dict(pair.split('=') for pair in (
     '帖前=1TH 帖后=2TH 提前=1TI 提后=2TI 多=TIT 门=PHM 来=HEB 雅=JAS 彼前=1PE 彼后=2PE '
     '约一=1JN 约二=2JN 约三=3JN 约壹=1JN 约贰=2JN 约叁=3JN 犹=JUD 启=REV').split())
 BOOKS.update({k.translate(str.maketrans('创书诗传赛耶结弥鸿玛约罗启门亚贰叁','創書詩傳賽耶結彌鴻瑪約羅啟門亞貳參')):v for k,v in list(BOOKS.items())})
-BOOKS.update(dict(pair.split('=') for pair in '創世記=GEN 创世记=GEN 罗马书=ROM 羅馬書=ROM 约翰福音=JHN 約翰福音=JHN 詩篇=PSA 诗篇=PSA 希伯来书=HEB 希伯來書=HEB'.split()))
+BOOKS.update(dict(pair.split('=') for pair in '創世記=GEN 创世记=GEN 罗马书=ROM 羅馬書=ROM 约翰福音=JHN 約翰福音=JHN 詩篇=PSA 诗篇=PSA 希伯来书=HEB 希伯來書=HEB 以弗所书=EPH 以弗所書=EPH'.split()))
 PATTERN = (
     r'(?P<book>'+'|'.join(sorted(BOOKS,key=len,reverse=True))+r')[ \u00a0]*'
     r'(?P<chapter>[1-9][0-9]{0,2})(?:[:：．.](?P<verse>[1-9][0-9]{0,2}))?'

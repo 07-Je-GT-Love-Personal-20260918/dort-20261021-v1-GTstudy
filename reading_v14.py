@@ -42,6 +42,6 @@ def improve(out):
    data=soup.new_tag('script',attrs={'type':'application/json'});data.string=json.dumps(cards,ensure_ascii=False).replace('</',r'<\/');box.append(data)
    heading=sec.find(['h2','h1'],recursive=False)
    if heading:heading.insert_after(box)
-  soup.head.append(soup.new_tag('link',attrs={'rel':'stylesheet','href':'reading-v14.css?v=20261201.1'}))
-  soup.body.append(soup.new_tag('script',attrs={'src':'reading-v14.js?v=20261201.1','defer':''}))
+  soup.head.append(soup.new_tag('link',attrs={'rel':'stylesheet','href':'reading-v14.css?v=20261201.5'}))
+  soup.body.append(soup.new_tag('script',attrs={'src':'reading-v14.js?v=20261201.5','defer':''}))
   page.write_text(str(soup),encoding='utf8')

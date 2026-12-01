@@ -75,3 +75,5 @@ def enhance(out):
 
     from reading_v14 import improve
     improve(out)
+    from redesign_v15 import redesign
+    redesign(out)

@@ -1,0 +1,782 @@
+{
+  "date": "2026-12-02",
+  "source": "CCI direct official page content",
+  "normalization": "whitespace only",
+  "entries": [
+    {
+      "key": "confessions/canons-of-dort/section1/1",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/1",
+      "sha256": "2a156c634729a955ea9ff8d24a5a4691d884ba887e02253a7f6579629d2b4468"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/10",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/10",
+      "sha256": "2f0d176290f2742cfcf87e30617b48da5228679b62e69170ed8e8166cf5c38f7"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/11",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/11",
+      "sha256": "0bf0a4fe4a9d1872abde8d9406acce2e040d3e871e4d3609126160b443cca814"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/12",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/12",
+      "sha256": "1f4f90b0d21c5d1328a0983f7c2445d47f46ab6bafe64e3f79ab7a12570541f4"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/13",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/13",
+      "sha256": "df0e78618bbe4d3ca4b63ff8af9db39d0bb0f3ecfe2d3b51166f5374482d219c"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/14",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/14",
+      "sha256": "c4158f3e193d1c9549ebcb1b8cb80e45fd622baf2d390b67650a717f1649d516"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/15",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/15",
+      "sha256": "38b7bb963bde97db5d5997dd77100a84ffe4d7b3daa3f2a301ccdfb92ae46d37"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/16",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/16",
+      "sha256": "069664fc5f4dd51c39728a181b67c22180e399be6926aa8612900227e71a9378"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/17",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/17",
+      "sha256": "9e51908d0aa3fdc92dfe419ab3e7d5691a4a87ec42ee325a432ac29622c7bcbd"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/18",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/18",
+      "sha256": "322ee94d70c869dbab95d860510e25036ee7425d8def01a5324fb145711088c9"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/19",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/19",
+      "sha256": "5320351baa92a2eca3aba4db6221651cf8415432c6a46eb66bafefa09754e012"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/2",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/2",
+      "sha256": "8240ef2dc2f7ccd1468b3a267baee45ecda4b7b082dc630393a0ea45731275d0"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/3",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/3",
+      "sha256": "d0394783dae05818c8f771eb76ed2885a76ce34b461a13ac02cd4a594a37cd2b"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/4",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/4",
+      "sha256": "329b9d5b1968515a76ebd8389e7f9b076be51ac7dc8e8f8c743a8b6d88dda2bb"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/5",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/5",
+      "sha256": "26b25e8dd9c9e4cacd8ec8a0044893cff52b74f37d72659229315722be65c6f8"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/6",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/6",
+      "sha256": "72ad0aa80e2d93e3cfd6c271749cea66fc50835ea96487c1995ea8c0cd278d99"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/7",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/7",
+      "sha256": "1f6e33b067c5c7d9dbe4e8507485cd47495c6913228dacec297461930873f329"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/8",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/8",
+      "sha256": "616e0f429402cfc80f4c4a85467a77f2d4878dd68043040bddbc5e7c3b5ea6c3"
+    },
+    {
+      "key": "confessions/canons-of-dort/section1/9",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section1/9",
+      "sha256": "d9e228483eb36644c05358b9557aaf3bab996650f27025a5dd9c540b37be2915"
+    },
+    {
+      "key": "confessions/canons-of-dort/section2/1",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section2/1",
+      "sha256": "e38692416df1b1c09f879a435551005b3548487de1d1e1b26d2a520de5269d23"
+    },
+    {
+      "key": "confessions/canons-of-dort/section2/10",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section2/10",
+      "sha256": "961c06d15c25adb5f5c24d5c893884b69a952cf06a73dc8ff28783b5e18dee85"
+    },
+    {
+      "key": "confessions/canons-of-dort/section2/2",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section2/2",
+      "sha256": "7fe15a3294d39a1f5dd7261d304dbbb9e98f709a8486b5ae679a2d3a369fc0cc"
+    },
+    {
+      "key": "confessions/canons-of-dort/section2/3",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section2/3",
+      "sha256": "22056ce0ababf15035778d8ccd0e35d52e4ac808665eae0926954f58a600a0a3"
+    },
+    {
+      "key": "confessions/canons-of-dort/section2/4",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section2/4",
+      "sha256": "586f44fa43cb70aa690081fecbbd24fd00bf88c2d0fc6bf05d5db904cf149717"
+    },
+    {
+      "key": "confessions/canons-of-dort/section2/5",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section2/5",
+      "sha256": "b5d30f871ecae9cce38486b1cba2c1ac6efb7557d0c21a3a5fef73c6feb418b3"
+    },
+    {
+      "key": "confessions/canons-of-dort/section2/6",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section2/6",
+      "sha256": "aa7bc0b57bcd1781a4b6771c2fe6adaa6084dfcf34ec6ad12e79fc355686cc8b"
+    },
+    {
+      "key": "confessions/canons-of-dort/section2/7",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section2/7",
+      "sha256": "1ee00f830db8e6f4d339bdaaeab0aabff3fa38cadfad92f682d7d45823a2e2ef"
+    },
+    {
+      "key": "confessions/canons-of-dort/section2/8",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section2/8",
+      "sha256": "bd03b6cf96ac743e22e7395d5ae09de87acf3a9dcd4f26a46ca8777817507ce1"
+    },
+    {
+      "key": "confessions/canons-of-dort/section2/9",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section2/9",
+      "sha256": "318063b92b5769f77a35e6f162ba8e0db07306bf42e4966babc6da424aa2f960"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/1",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/1",
+      "sha256": "fabfad0f4159a16418d93e8d162f0f8404848a0cbc64358e27275c6fd243c31f"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/10",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/10",
+      "sha256": "ffca7ec342804291f88ef95c57bab58a39646dce8d8cf4eee94c1213182de094"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/11",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/11",
+      "sha256": "294830b096ddee5a60468942f29b58f63632253ae56909cc84991d41fa87fd8f"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/12",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/12",
+      "sha256": "dcba98edea443e573de565ba3552a1bc191774bad484ba869f502be9e6e4732c"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/13",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/13",
+      "sha256": "b24d2645ef6615ec75d71e9cd4c5f7a2ae298b309f35dbc88ab84ab812411699"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/14",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/14",
+      "sha256": "59895effec3d093260f4960624840be67c4ff651feaeeb4f691fe34688a76047"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/15",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/15",
+      "sha256": "be6cddab3293f3d249544a606e43ad606b88438937e53bdcdcdf04bf6888d5db"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/16",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/16",
+      "sha256": "bc5b9579593911cdff4da93b49d8ac8e2520d5bf435204d3fc93692b65615216"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/17",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/17",
+      "sha256": "270fa52295cd5c5ad2ca05c2f1db25e1483e65632949af3b0289a29e16a6a547"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/18",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/18",
+      "sha256": "c499222397df69ed8d1a950bc94704668a626cdde4d94210ff66fb6d9d52a05d"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/2",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/2",
+      "sha256": "d797e356ad922f98b9337e8ca123d4ba9bf38b39c1e87fd82f483207dfb88b2b"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/3",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/3",
+      "sha256": "d9a30f8ee2a8663d246c4790a475594db4c40478e59f7f2d2eb77045d28c74f9"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/4",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/4",
+      "sha256": "509e743b503295d9079ef43a55e9997d5a727c9a0e190f2931b5f52d89eaf45f"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/5",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/5",
+      "sha256": "fcd940e28e3ccc6f8634f5244a70a7d88e9f14de4f94518b08556c7ba37c2076"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/6",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/6",
+      "sha256": "2a3275dad8cd9297ab6832ff7f1d2913d9144e356d64f885faa7c4821563b58b"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/7",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/7",
+      "sha256": "edc53f60aba90aedc95cb7a313207944ddd0d979f69791f3c921dd2aed79e906"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/8",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/8",
+      "sha256": "7d74e3bb6b22ab4888cf62083a2189b42abf52e9072f86642ae2619eb17688bb"
+    },
+    {
+      "key": "confessions/canons-of-dort/section3-4/9",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section3-4/9",
+      "sha256": "8d71e5c81f6ac3c36d2cfbba79e22f24e8f7f784de9243402f305ac561ef8a5e"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/1",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/1",
+      "sha256": "41cf3d9c74ffab5cc4f8270f5c8b52d1017b5c82e7e04d1bd85acdc65bfce789"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/10",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/10",
+      "sha256": "6c1daadda6ec51ab6994d536cfe0d42160ba935653757db30eb6891edf8436ec"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/11",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/11",
+      "sha256": "d0f2bfcccef72e29faa37bb2bb6141b90a497762dff22b93b95567e474cab94a"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/12",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/12",
+      "sha256": "513a6a64517b9a9b3c077e05d0efb25197927161ab17e0e61e71026e9fad7e10"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/13",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/13",
+      "sha256": "c1579384c7acd48f0ca243f4695955c5d5c2a2dc91057c7f817e03eb83a556e3"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/14",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/14",
+      "sha256": "6ac7150383ac209ef3c0c78c5d1fb0f0134f9c03a52807069b456c5cd0cb79c8"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/15",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/15",
+      "sha256": "76e4e2477dac828339ff3dbd8b9629d6067f7628de709359c454106781bf153c"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/16",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/16",
+      "sha256": "00ad1a025b1561db183d63bc718d3fd45072383ba78883e1b972447d64b74333"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/2",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/2",
+      "sha256": "94df030702b5bce6711bee9421ead517c9c12fcf6c8672777042b9bba98d6bf9"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/3",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/3",
+      "sha256": "acda2621c9219a0ee74b8ad53b5768aedf79406ce93b715e95133610d4f2f794"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/4",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/4",
+      "sha256": "87c2a7f8d3dbdf4b25a241729922f607e63b49471f72596bb1c2eb3a0ed8c4cf"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/5",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/5",
+      "sha256": "988a749632aac06a357d3a6c0d0d3bf37350d9d043bee03b352d07e77d7f5439"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/6",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/6",
+      "sha256": "53ad497c088cc11a2385052fe60658c38351bfb56b207bfe5d3af5a54a62da66"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/7",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/7",
+      "sha256": "7a21da555017ee31986df0a41e569b8ea26f2f77ddad481c80b9d34b70fe099a"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/8",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/8",
+      "sha256": "f91039d520cc2ef50228378d89fac131b3638042772bd32fef8a683f973144cf"
+    },
+    {
+      "key": "confessions/canons-of-dort/section5/9",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/canons-of-dort/section5/9",
+      "sha256": "d4f37d878abe3e098314fab7efecb1440014c1e0c3230fbd1846eb1297760bb1"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/lord-day-1",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/lord-day-1",
+      "sha256": "144257fdc4cbe80cdd21bf7f15feaa6fa9fb3187b9afb03b9856f092dadff605"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section1/lord-day-2",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section1/lord-day-2",
+      "sha256": "43b37881769693ed8cfa17420c1d87887595ecb903466064baa59860b90cb291"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section1/lord-day-3",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section1/lord-day-3",
+      "sha256": "7f0cfc7740f78bb098ac7cb64dce382157ba5ba840478c1f5dd1755378ec39d6"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section1/lord-day-4",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section1/lord-day-4",
+      "sha256": "5e18b668b6caf76523cf3ffa8cde6a22a343db0895296db54987ccf38672aeac"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/lord-day-10",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/lord-day-10",
+      "sha256": "663c26b40d29d48adbfb685b445020d4a33bb7507cc84806a0c5387ef858d0c1"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/lord-day-5",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/lord-day-5",
+      "sha256": "9f07b7e6b302a2bd2f649c922b1226042b7da7408c6ff74c7112fbe499fec089"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/lord-day-6",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/lord-day-6",
+      "sha256": "574aa9d82a1cdd97371815717f62747381a099f53b7d09defd0471a9af45e884"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/lord-day-7",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/lord-day-7",
+      "sha256": "b3422d7c1d1dacf4e32757ca848982c7272a7e133dda04ac91de60a3a641f973"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/lord-day-8",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/lord-day-8",
+      "sha256": "cae25cd5200914ae28f510359891a85c4f524295d9e2ab44ca6f6b94815c36e1"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/lord-day-9",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/lord-day-9",
+      "sha256": "ccab1eee97267ad28824a84740c7720569d35bc7f1af77c717fb77f07b1915b9"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part1/lord-day-11",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part1/lord-day-11",
+      "sha256": "041a4673cf21d2f45cb73115064856d08d1609b3c7a6af0ba5fb6fb9435a1a69"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part1/lord-day-12",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part1/lord-day-12",
+      "sha256": "5fff098246b80745b72c3cb9d25dae94dcdde2a1983173cced7967260e69aa6f"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part1/lord-day-13",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part1/lord-day-13",
+      "sha256": "5cae7480744862abd19eb307bbbcc914effb0c0f692265731e8522d8feaf3d0b"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part1/lord-day-14",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part1/lord-day-14",
+      "sha256": "951393348c1126689c4b486defc2a0d35955e410f94a0546b0bcd81110353b8b"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part1/lord-day-15",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part1/lord-day-15",
+      "sha256": "6add7cd21a179761bedbb2d024f8ad7dc0e5d0ee57ddefa3e8b8c7ae010ab32d"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part1/lord-day-16",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part1/lord-day-16",
+      "sha256": "3d5f0f3bd09e08bea78bfc3219f91cb97c1154e8b0bcf594767d9f853be500eb"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part1/lord-day-17",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part1/lord-day-17",
+      "sha256": "be6f01263baf502b7b562f3d8dce58c9583321e54047ded59b95dcca000a613d"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part1/lord-day-18",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part1/lord-day-18",
+      "sha256": "4d98ea5b0d7a70a4dce6ae8ef25ecd6eb5086b5348aca8c6f356d10da79aacf8"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part1/lord-day-19",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part1/lord-day-19",
+      "sha256": "8893377d0c860a5efba175de02ef18e6a7c7e6a1f0f0e5d0c8e225df817707f4"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part2/lord-day-20",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part2/lord-day-20",
+      "sha256": "d91f1ccb448c735d4f5497985369a97214d0d508c8931a9df6738599dda63084"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part2/lord-day-21",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part2/lord-day-21",
+      "sha256": "7adc6c3f520aa8327c6cc953e8cf8299fb33b42e47eee6c7c2fda4f17058088b"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part2/lord-day-22",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part2/lord-day-22",
+      "sha256": "3ab5f6abfb3dcd6dba63d447efad594421dede4916fa08e0953d1c9ec33b4d8b"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part3/lord-day-23",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part3/lord-day-23",
+      "sha256": "4ee85d2fe3b080be1db0b07545d9d6ee44b05b0b43298430875d9a315df976b3"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part3/lord-day-24",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part3/lord-day-24",
+      "sha256": "907aea7d95f7ad6cc9f2f707576dfaa7ff05e14bf2612e0f674b73d19cb2b59b"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part4/lord-day-25",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part4/lord-day-25",
+      "sha256": "3042fe3a5f84d427498ba7dcbc621236c74cb3c64dd3fb4bd0e242d91160cb8f"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part5/lord-day-26",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part5/lord-day-26",
+      "sha256": "3db3496421352aa0bd07c3eccb242005b916f07b07cc8afdb7b70afe3a13c224"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part5/lord-day-27",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part5/lord-day-27",
+      "sha256": "d189d011996acd985b5ea93faa46c35732bf7a6173e2c072de6a9dcdfcbbe089"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part6/lord-day-28",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part6/lord-day-28",
+      "sha256": "4553601294e555393334a6b569f2004610f58f1fc7cce6447506c2edb42b0871"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part6/lord-day-29",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part6/lord-day-29",
+      "sha256": "f7536285c9dade9c8aeee8c8540c391d8277a2caae7fa7da38358e310e08a5e3"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part6/lord-day-30",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part6/lord-day-30",
+      "sha256": "80ec687c77d6743bf6f788cf2ad1d2c42eddba653fc689fb1321718decbbaa28"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section2/part6/lord-day-31",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section2/part6/lord-day-31",
+      "sha256": "ef0bb964946e176f37ca34a158aa34f2c51c8ececda9cbe5522585be051924b0"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/lord-day-32",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/lord-day-32",
+      "sha256": "bce72e34a6e287de58ad81076f973761de22a0568217fd56af009b365d697d2e"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/lord-day-33",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/lord-day-33",
+      "sha256": "384c57421c6e5f4fd1fc31245f6647c7f5331485232a05b35a457eed3df5eb3e"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part1/lord-day-34",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part1/lord-day-34",
+      "sha256": "bbfb63f89181095a5416d84f133df0e73c3d7b6c81a24a398a2989a85ce2ad75"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part1/lord-day-35",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part1/lord-day-35",
+      "sha256": "a4b8b6bd10279b97c2c3fe467df8e81e006db79c8eabe322092f633cb1d82936"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part1/lord-day-36",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part1/lord-day-36",
+      "sha256": "991ff0be45d2d9b724494a68de61d1a0724a6f6c545acdda950b9da036d888e0"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part1/lord-day-37",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part1/lord-day-37",
+      "sha256": "6c457c4ec8a77812746ccd43ce28b0f461b8bb829f332ffe10e8dd0e4f925f4f"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part1/lord-day-38",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part1/lord-day-38",
+      "sha256": "583a8f188a833dcb05db79d0462f274049810165d82d355aaf4c4446e912d983"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part1/lord-day-39",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part1/lord-day-39",
+      "sha256": "8ca4ea3c15be1b446aa67158275c41e3191a6760f2db78c270dbf309e3bac36d"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part1/lord-day-40",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part1/lord-day-40",
+      "sha256": "352a84a76e9dc146a6e5c2831969db3dcce4a63e92a48231484fb7a9eb96804f"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part1/lord-day-41",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part1/lord-day-41",
+      "sha256": "3b5051ec6d6ceba910e2a306ce089ae8b49de874abef3574aa65a6235634a925"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part1/lord-day-42",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part1/lord-day-42",
+      "sha256": "748852843e8ff6797487738d2c30ff74dca2e37718bb160047b496a8f57a2c31"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part1/lord-day-43",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part1/lord-day-43",
+      "sha256": "fe3abeca3b0be59be2cee26c0653e172d5199671d9b5113d5b79f8ae2aa798e4"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part1/lord-day-44",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part1/lord-day-44",
+      "sha256": "4fb5e869379e8a883a41986bad00124506fd681f5f4799b2bb491b4aa6c49226"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part2/lord-day-45",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part2/lord-day-45",
+      "sha256": "bd1fb0899578455f135010ca297c4d29c9dcca706a44818e8d02ed295de605ff"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part2/lord-day-46",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part2/lord-day-46",
+      "sha256": "91e2345d90e81efb0ad5b09d607129bfadea9cfc28cf2bca61a20e6ae1f2978b"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part2/lord-day-47",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part2/lord-day-47",
+      "sha256": "5eb6fd0520a75edec0c4fbb1f7c52f75d528afe180d813f205be1ba513c4294d"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part2/lord-day-48",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part2/lord-day-48",
+      "sha256": "c1ccf299aed068e6ee1cee42ce33d8d88dd29a9c2865e333d7b80efdd0b53fd0"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part2/lord-day-49",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part2/lord-day-49",
+      "sha256": "551cc6b7d93ceacdccd013c7cc62f4dc3a1fe03d1c3b41ad68f7fcc42f8d6a17"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part2/lord-day-50",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part2/lord-day-50",
+      "sha256": "ae99d58c884d70c99442623a524fddcb0d815caa9593bb4b84a0f5d6bf9ebd87"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part2/lord-day-51",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part2/lord-day-51",
+      "sha256": "f808d1028f86f71b3a4b8a63fd85f0b9ff7a5f96dfdfa386d8732dca3b5d926e"
+    },
+    {
+      "key": "confessions/heidelberg-catechism/section3/part2/lord-day-52",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/heidelberg-catechism/section3/part2/lord-day-52",
+      "sha256": "8b187fa55f1e818cfe98ed2ebac78e5fcbceec33a719f5cf58b07d2f1279d7ce"
+    },
+    {
+      "key": "confessions/the-belgic-confession/1",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/1",
+      "sha256": "c5e548b27329413bd51ab90375a147da6bcba4e48410c2067167556445546bd8"
+    },
+    {
+      "key": "confessions/the-belgic-confession/10",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/10",
+      "sha256": "5fda1368a34ecd2f6a2c43fabac9157fd7cc3745880c1a06440028b3824bcfca"
+    },
+    {
+      "key": "confessions/the-belgic-confession/11",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/11",
+      "sha256": "80fbbe1f0486dcc633a8bfc9e1956ec71072864b1d0ed9300357cee30cdfa2d9"
+    },
+    {
+      "key": "confessions/the-belgic-confession/12",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/12",
+      "sha256": "5897e68fea72640cb112902cafe67f5ed217ea8896a0080839ee8d3ea2728bbb"
+    },
+    {
+      "key": "confessions/the-belgic-confession/13",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/13",
+      "sha256": "fde079720dfa1fe48734d8a603af1435fc948f33335b28455fa1214d063f95e7"
+    },
+    {
+      "key": "confessions/the-belgic-confession/14",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/14",
+      "sha256": "c08fc75cd4408a0835a696a7fd5fa809af993eb0e6e8c0d83455514e4a935dbc"
+    },
+    {
+      "key": "confessions/the-belgic-confession/15",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/15",
+      "sha256": "389c41b0c2cfe78b96edff87a551cd9a9f4edc8edbbf163142f22ad5aac0d203"
+    },
+    {
+      "key": "confessions/the-belgic-confession/16",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/16",
+      "sha256": "da2751b2d7c51e250c60228a97ea3f1a432b142afea37436a9f8ce5b1c5ba253"
+    },
+    {
+      "key": "confessions/the-belgic-confession/17",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/17",
+      "sha256": "39901f1b31b957c8559a1dc79e719863b3cb7d77f5a440ce7d6d6ebd7e175dd9"
+    },
+    {
+      "key": "confessions/the-belgic-confession/18",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/18",
+      "sha256": "947b7d30c16ff55797a57fd2d1dae6bad19058b3d6f78eb123c6de9b38293d5f"
+    },
+    {
+      "key": "confessions/the-belgic-confession/19",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/19",
+      "sha256": "676f71f7bd98be640df4db7ef8816391c8fbf688acf54c7ebad1e2a5cd80cfec"
+    },
+    {
+      "key": "confessions/the-belgic-confession/2",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/2",
+      "sha256": "071ceb64ade82f47d136e01e2eeae57c6664c430011f0e04caa80643eb49706e"
+    },
+    {
+      "key": "confessions/the-belgic-confession/20",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/20",
+      "sha256": "f4e237d5a7514f50815b8ba4623464dc853f2016649250efb65f05673ce3d86d"
+    },
+    {
+      "key": "confessions/the-belgic-confession/21",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/21",
+      "sha256": "19bc7156bff3da6278aece8099b1111d53e3fda9115bed3216440f29d014ffea"
+    },
+    {
+      "key": "confessions/the-belgic-confession/22",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/22",
+      "sha256": "43cc284f35c7183da71eab410fda9d291329aad3cb8cc658181badf737f605b0"
+    },
+    {
+      "key": "confessions/the-belgic-confession/23",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/23",
+      "sha256": "b45232487ea2c38d2f3f9426c30003f2567825c8591498bcad409b89451ca881"
+    },
+    {
+      "key": "confessions/the-belgic-confession/24",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/24",
+      "sha256": "416b54749635bfacf133cbaae2b0cc816993ac44de8242ecbae773aba4912d5e"
+    },
+    {
+      "key": "confessions/the-belgic-confession/25",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/25",
+      "sha256": "ada65522cf3e5086a07317fc528b4e071874625530a30e617aa969f9c1d64199"
+    },
+    {
+      "key": "confessions/the-belgic-confession/26",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/26",
+      "sha256": "de534df0d721bfd9f3c0957718334dfca7f729a3bf5209946e970cd54aadecbf"
+    },
+    {
+      "key": "confessions/the-belgic-confession/27",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/27",
+      "sha256": "6ab40cb90fd071fe2325fefd1205a27111deb8c65711d40ad06da5d9c7ec090c"
+    },
+    {
+      "key": "confessions/the-belgic-confession/28",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/28",
+      "sha256": "b1d293341e6da89dbb72e07e98fe28a5f4a1202d252b98e66fcc8e52ecffed61"
+    },
+    {
+      "key": "confessions/the-belgic-confession/29",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/29",
+      "sha256": "bd0e05fe7fb8b423c9de37b00abda3fd9cf3f7d649b6c44556c2678d69a168b8"
+    },
+    {
+      "key": "confessions/the-belgic-confession/3",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/3",
+      "sha256": "886ba1ec1ef67097cb0408552c04ac30b61526283fa723a8a4af4363a63b640b"
+    },
+    {
+      "key": "confessions/the-belgic-confession/30",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/30",
+      "sha256": "77d8eea49373ade999d728ea6ad7c1ff613c1fa22548b7dfa2e545e8b40ee40a"
+    },
+    {
+      "key": "confessions/the-belgic-confession/31",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/31",
+      "sha256": "2c3b38e2a2b5a7bb30bfc185b2880d894e7ffe02eeeb4bfb0d2d73ae15fdb70e"
+    },
+    {
+      "key": "confessions/the-belgic-confession/32",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/32",
+      "sha256": "b3f91087fe892100bf912ecf407a10b30dd56f4bf7fa887a3c2ab469d922f2b1"
+    },
+    {
+      "key": "confessions/the-belgic-confession/33",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/33",
+      "sha256": "f23e8e1e29a58b0f975ad265c4ae778c91a5f6dd5d68cfba143af5d6e6db01a4"
+    },
+    {
+      "key": "confessions/the-belgic-confession/34",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/34",
+      "sha256": "df87ff68327c6187b517e9d104325133c0fe22b7c70e6864824f26103012e779"
+    },
+    {
+      "key": "confessions/the-belgic-confession/35",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/35",
+      "sha256": "a5c2d963311e308f3730bd7f6c0cf91ce5e7d4e836da1ca8ee33694c1bf4e255"
+    },
+    {
+      "key": "confessions/the-belgic-confession/36",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/36",
+      "sha256": "9e61338a20bd1c27450ea294f1eb82ea00cdc7c68d80c0b81a2018a6e7fdd513"
+    },
+    {
+      "key": "confessions/the-belgic-confession/37",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/37",
+      "sha256": "76eb83cfda17e6be4b7626e129816f3e8f81e9434cd6a1a4e28412315565bdc5"
+    },
+    {
+      "key": "confessions/the-belgic-confession/4",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/4",
+      "sha256": "f01b77e3872546bade5438232e44f674ed7758692b54ef1d0e24939c68e037be"
+    },
+    {
+      "key": "confessions/the-belgic-confession/5",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/5",
+      "sha256": "85d235e86df3464b7e84f084476ae7dcdc6a283721c822d84a5331e8e7bb9c6d"
+    },
+    {
+      "key": "confessions/the-belgic-confession/6",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/6",
+      "sha256": "0d27da38bada6277d2aa5c032e86196c5cfe2a15597126e4e515a4766616298c"
+    },
+    {
+      "key": "confessions/the-belgic-confession/7",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/7",
+      "sha256": "ef3abff5ea247c391992175b7355b044dada321f28f1ab18cf0e1a3a5844978a"
+    },
+    {
+      "key": "confessions/the-belgic-confession/8",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/8",
+      "sha256": "8be06a61de93f95a6690e3cc5851df1211742f8ae21f9b07d1999bd8a9aee35d"
+    },
+    {
+      "key": "confessions/the-belgic-confession/9",
+      "url": "https://ccifellowship.org/books/book-of-praise/confessions/the-belgic-confession/9",
+      "sha256": "229855c6dcb304a41c9413a17ed8eff5a8eb0df6686a2482a64be3b8671c0ad2"
+    },
+    {
+      "key": "creeds/apostles-creed",
+      "url": "https://ccifellowship.org/books/book-of-praise/creeds/apostles-creed",
+      "sha256": "0e89c462973a2fdf3b95a59cdd7df218444768e18b52995521b62eecab3df94b"
+    },
+    {
+      "key": "creeds/nicene-creed",
+      "url": "https://ccifellowship.org/books/book-of-praise/creeds/nicene-creed",
+      "sha256": "8d8511eaec46279095b75f096ade8096210caf8f6260ddd8656a6d8273f78c4b"
+    },
+    {
+      "key": "creeds/athanasian-creed",
+      "url": "https://ccifellowship.org/books/book-of-praise/creeds/athanasian-creed",
+      "sha256": "8eb0ff04badd9627bbd01b1afb6d43268fc42bbc6bce2e335ef62127fa3cc6a2"
+    }
+  ]
+}

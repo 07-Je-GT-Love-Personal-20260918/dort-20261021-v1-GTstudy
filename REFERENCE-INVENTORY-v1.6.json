@@ -1,0 +1,698 @@
+{
+  "CC": {
+    "html_pages": 11,
+    "resources": 26,
+    "pages": [
+      {
+        "path": "docs/acts.html",
+        "url": "https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/acts.html",
+        "characters": 2140,
+        "sha256": "1cef146e6aa52fe628714b1ae4961aa1724241676ed97a63b4a624e52ca5e352"
+      },
+      {
+        "path": "docs/books.html",
+        "url": "https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/books.html",
+        "characters": 22,
+        "sha256": "f661686be480c116031c3145957be064a93cd27e754b0db5e924f383bae268e2"
+      },
+      {
+        "path": "docs/classic.html",
+        "url": "https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/classic.html",
+        "characters": 38855,
+        "sha256": "292725a3102b13a39571da4f7dd7c424f2d62ed1e62ccb3ed34b20283681b9a6"
+      },
+      {
+        "path": "docs/compare.html",
+        "url": "https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/compare.html",
+        "characters": 4600,
+        "sha256": "9874e2ddd5d1356eb830556ed070bcd9f8e840ebb23100e22fc1e0bc18919bba"
+      },
+      {
+        "path": "docs/creeds.html",
+        "url": "https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/creeds.html",
+        "characters": 78164,
+        "sha256": "a33366f77caf88e2e693cc34a2707b0b2b027ac3ed5b803b4d9a258cef408e5d"
+      },
+      {
+        "path": "docs/gospels.html",
+        "url": "https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/gospels.html",
+        "characters": 3638,
+        "sha256": "517db114f9c07ddf5c19621cf6967bd13cd574ae76a19c682570737bc8f4710f"
+      },
+      {
+        "path": "docs/index.html",
+        "url": "https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/index.html",
+        "characters": 344,
+        "sha256": "6f57835a9ef45c58841e949f7134ce455d85c694f4924ff74eb592b5a53a7628"
+      },
+      {
+        "path": "docs/kings.html",
+        "url": "https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/kings.html",
+        "characters": 3097,
+        "sha256": "554d7f3865137c50cbd7af962a5d895bcf44d2330ff321af97ce104b5b168feb"
+      },
+      {
+        "path": "docs/maps.html",
+        "url": "https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/maps.html",
+        "characters": 1966,
+        "sha256": "d6b3fcd57a0b333b3791f246863a38eb6f0ab52696ffb7448a9ba22884b5ca17"
+      },
+      {
+        "path": "docs/overview.html",
+        "url": "https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/overview.html",
+        "characters": 9434,
+        "sha256": "213e157cd104a88b4bb35bb5d10b5047c2a33983d9cdcda29c1e763ab45ac4ef"
+      },
+      {
+        "path": "docs/stats.html",
+        "url": "https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/stats.html",
+        "characters": 2479,
+        "sha256": "7ca2848fa3b7ac2e5486e8b197e46f71cc4fcd87c9d312a97e9c4470db4f025d"
+      }
+    ]
+  },
+  "GROK": {
+    "html_pages": 103,
+    "resources": 118,
+    "pages": [
+      {
+        "path": "acts.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/acts.html",
+        "characters": 11086,
+        "sha256": "19614194dcd6fa058b33f00c94d0a792cd9ab1e4815a434e605f7c5ad16e0c9e"
+      },
+      {
+        "path": "compare.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/compare.html",
+        "characters": 18478,
+        "sha256": "bc308cb77b941d417ab67e658aef87a8d48a6655d9fc30ffa68cf42c7e85752f"
+      },
+      {
+        "path": "covenant.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/covenant.html",
+        "characters": 8356,
+        "sha256": "b6a81196d58a468cea249ec17de13bb77804d8a95e7d44bbb1f26c7d1131b8e0"
+      },
+      {
+        "path": "creeds.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/creeds.html",
+        "characters": 11328,
+        "sha256": "fdb499e3bd2499b76417c68f724a0dac78886a82964124555d122c1143c697ee"
+      },
+      {
+        "path": "culture.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/culture.html",
+        "characters": 9509,
+        "sha256": "5dffc584cfa8a16bce6c9d234a6cf062903ab01c31a4bf3131d62fc01b5b2fbc"
+      },
+      {
+        "path": "epistles.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/epistles.html",
+        "characters": 11051,
+        "sha256": "f0d07b2c1491da39dd64a2b1de348423488342fd558902cfdb314fe9bcfd213d"
+      },
+      {
+        "path": "forms.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/forms.html",
+        "characters": 76054,
+        "sha256": "eb8eb369be809ffc48100161bfe93301cbbbd054a5eecfaff92e170d606d40e2"
+      },
+      {
+        "path": "geography.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/geography.html",
+        "characters": 31917,
+        "sha256": "d8edeae2da8d03b062c97bb12eae7bbe54b6a250798b0b1b8e46a484d7e88338"
+      },
+      {
+        "path": "gospels.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/gospels.html",
+        "characters": 14343,
+        "sha256": "4a988a9ed2f79b276061eb06d9bd64bf60a7a6d3df10e215e6f00b71ef50d2b6"
+      },
+      {
+        "path": "harmony.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/harmony.html",
+        "characters": 10358,
+        "sha256": "bddfd99a582cc5f5a8a81655fa33ff6be154057fc7786a484315466b4220bb95"
+      },
+      {
+        "path": "history.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/history.html",
+        "characters": 10162,
+        "sha256": "8c5d2dc5f05767fccd88dc64c599838cb4d6249367703d2d4031d99786e3ed1e"
+      },
+      {
+        "path": "index.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/index.html",
+        "characters": 5135,
+        "sha256": "223fb06e5ed32020c47c49b5ef6f3967ba59f8fe6ffbac8c2b4bcb4c524b3fe4"
+      },
+      {
+        "path": "kings-chronicles.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/kings-chronicles.html",
+        "characters": 9801,
+        "sha256": "5027c4957e0a1c81aa571bc2dd4e240a6a6db805b55015db7bf3f696e48013e7"
+      },
+      {
+        "path": "life-of-christ.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/life-of-christ.html",
+        "characters": 11770,
+        "sha256": "b82994c46443d54e0c54a4a623dbb014f7ee9fd232ab1648c0efa00d776d64dd"
+      },
+      {
+        "path": "liu-ap1.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ap1.html",
+        "characters": 4656,
+        "sha256": "a1e3e8f7055faf4638c9a62b95095bdaa2fb7d547da938a33170e9a19cc100c6"
+      },
+      {
+        "path": "liu-ap2.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ap2.html",
+        "characters": 4736,
+        "sha256": "192504ec078d840b5960939caf9daa594f4426664c9c1ea419a3107711d4ed65"
+      },
+      {
+        "path": "liu-ap3.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ap3.html",
+        "characters": 3943,
+        "sha256": "804c71bf65da9558b9898999100b00e1c5c0a4e5a40fd5ee7cfa1a02f8f26937"
+      },
+      {
+        "path": "liu-ap4.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ap4.html",
+        "characters": 4112,
+        "sha256": "3c8c7c1d660f49abba2c5d505763360b176672a10b77239727b65ebfff475f6c"
+      },
+      {
+        "path": "liu-nt00.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt00.html",
+        "characters": 2348,
+        "sha256": "4c87550412d6a4df79a50142af1cba289f00aa62589d453dcfebea5198220854"
+      },
+      {
+        "path": "liu-nt01.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt01.html",
+        "characters": 4364,
+        "sha256": "6aa00cc6ebc25f4d2955009a836a4a0af7c6acf6d95df865f04381b064f3c093"
+      },
+      {
+        "path": "liu-nt02.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt02.html",
+        "characters": 4107,
+        "sha256": "0cd3ab7ef1a68374fe507e2331f46ebd01a840972c742aa691285870db49b493"
+      },
+      {
+        "path": "liu-nt03.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt03.html",
+        "characters": 4869,
+        "sha256": "bd1cdc11b05aba0dd8d81797ad293ddeadf27e15d5718257bb51787956c0723c"
+      },
+      {
+        "path": "liu-nt04.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt04.html",
+        "characters": 4417,
+        "sha256": "b93ee8b4374b53f3ced84c683ea6910d737ec01dee33f9d14a356d5eda0234cc"
+      },
+      {
+        "path": "liu-nt05.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt05.html",
+        "characters": 4479,
+        "sha256": "a5ab64869175927a8cff1d55c295368f1591de5c11ff9b9208f697265add037a"
+      },
+      {
+        "path": "liu-nt06.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt06.html",
+        "characters": 3682,
+        "sha256": "82fa2a40e324157adede1e90a318524c294629480852c7baf946ad3a208c52e2"
+      },
+      {
+        "path": "liu-nt07.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt07.html",
+        "characters": 4064,
+        "sha256": "37977b109701bd5323844aa1ca862b90b3a3137c4025236178391db68e4e9799"
+      },
+      {
+        "path": "liu-nt08.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt08.html",
+        "characters": 4032,
+        "sha256": "7853e8e14b73c513dc07f94d5a01bc6515894f934c3aa6b2be026724c9c58c45"
+      },
+      {
+        "path": "liu-nt09.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt09.html",
+        "characters": 3931,
+        "sha256": "57055959e6e8ae13653982d3d18d2a2ced057f23ecbce52c97baff6287c08938"
+      },
+      {
+        "path": "liu-nt10.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt10.html",
+        "characters": 3801,
+        "sha256": "98241f4c995fa1ab2969deaeba61b556d4f73ad416b8f53ccd986ebe70ba7e92"
+      },
+      {
+        "path": "liu-nt11.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt11.html",
+        "characters": 4243,
+        "sha256": "73abbd244d91347684f412e7c81d7bcff597295b4bacf026ff9da079e48ea828"
+      },
+      {
+        "path": "liu-nt12.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt12.html",
+        "characters": 4125,
+        "sha256": "301badf3465d1464e3281d66e6aee407f1a0fd99d23cc83827f6ff94c5657851"
+      },
+      {
+        "path": "liu-nt13.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt13.html",
+        "characters": 4372,
+        "sha256": "6a8b919e42fb9de8c82f5caa1a31bf44c47649dd896fb9613fbd96616b163b5a"
+      },
+      {
+        "path": "liu-nt14.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt14.html",
+        "characters": 3881,
+        "sha256": "25f80411b275faa43c1df1aeac3841657dca3aae658600cd59a435720aab59b1"
+      },
+      {
+        "path": "liu-nt15.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt15.html",
+        "characters": 3504,
+        "sha256": "969b9ce38e11273afb995d9ae9a16761cd08f3600e585fa49cd6352cda20bfcd"
+      },
+      {
+        "path": "liu-nt16.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt16.html",
+        "characters": 4112,
+        "sha256": "b9f594ff77e4181e448ca54587ff1bc21e909c8b564a958dc575549c53ba9bbb"
+      },
+      {
+        "path": "liu-nt17.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt17.html",
+        "characters": 4539,
+        "sha256": "2fe6be86b2b0e04761a720a83ae520e9e463f680f643ca238a0b835c6aee5932"
+      },
+      {
+        "path": "liu-nt18.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt18.html",
+        "characters": 3733,
+        "sha256": "c75f2149b416d58ff5ed37ac45bd58376293f4159fb7297417a56dd6c9e99ff6"
+      },
+      {
+        "path": "liu-nt19.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt19.html",
+        "characters": 4078,
+        "sha256": "c217d12b88fda8881ca2589c7667d3bb18318573d57d70da3f88b8a56a5c35f2"
+      },
+      {
+        "path": "liu-nt20.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt20.html",
+        "characters": 4816,
+        "sha256": "f18255f2a4a513dca82f041094dcd7bd9a04546b7b40bcb5e66f9d0920708d54"
+      },
+      {
+        "path": "liu-nt21.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt21.html",
+        "characters": 4511,
+        "sha256": "a201cbb209bf338c6643c5864882d65829d9c6da39a3c65280eee5b03a53664d"
+      },
+      {
+        "path": "liu-nt22.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt22.html",
+        "characters": 3824,
+        "sha256": "53da7ae402ba172fd62ad0dd7a466a36fb74740686f42b943ee8c1df3c7ab800"
+      },
+      {
+        "path": "liu-nt23.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt23.html",
+        "characters": 4490,
+        "sha256": "ce1e8a056c3d0da3be07ddf03dafdcdc245bea52d026c3cca9fb3e56d8e1e4f3"
+      },
+      {
+        "path": "liu-nt24.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt24.html",
+        "characters": 4106,
+        "sha256": "b81ce40e21508c5728c9bbd82ceb8ae8df706c76ad44c3e23d6dd0978082284e"
+      },
+      {
+        "path": "liu-nt25.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt25.html",
+        "characters": 3594,
+        "sha256": "5d659dcebc3abf0983eca8e2a4bb1706ce459fe0647e840f23fff908c10c62f0"
+      },
+      {
+        "path": "liu-nt26.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt26.html",
+        "characters": 3562,
+        "sha256": "9b878e152954830f18b47f4adea5faecc3f2c055d52100be1967acc1355ab51d"
+      },
+      {
+        "path": "liu-nt27.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt27.html",
+        "characters": 3854,
+        "sha256": "793fcad990c46da86cc852eed2add21cdab81b3d2c8711c900a1ef1305912409"
+      },
+      {
+        "path": "liu-nt28.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-nt28.html",
+        "characters": 4545,
+        "sha256": "27d225623a2b71f7ab5f40f72ca25351a5fa362e42cd817ca5545973b7536b8e"
+      },
+      {
+        "path": "liu-ot00.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot00.html",
+        "characters": 2270,
+        "sha256": "9fcb75161b388bfd0a1b66715d2dd9b929854a411c1802a157d8e8c41eb29e70"
+      },
+      {
+        "path": "liu-ot01.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot01.html",
+        "characters": 3920,
+        "sha256": "de13085311c5bb46ce9dfe0a53134ad38ac440ff7b132fdefa922b51cd2551cd"
+      },
+      {
+        "path": "liu-ot02.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot02.html",
+        "characters": 4428,
+        "sha256": "1b7c80f01384fc02d703264fc40344fd7bc3672c7bd164530000fc51af7b4f68"
+      },
+      {
+        "path": "liu-ot03.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot03.html",
+        "characters": 4344,
+        "sha256": "7def027bec333b2fb6534efbc2ff417e51e29bc136dd919b5117b427e8bb2112"
+      },
+      {
+        "path": "liu-ot04.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot04.html",
+        "characters": 4080,
+        "sha256": "5ba4157ef6e4d227c28a32595c14cf0c5e85a21ecd9609308c2bc89fc0c855ce"
+      },
+      {
+        "path": "liu-ot05.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot05.html",
+        "characters": 4490,
+        "sha256": "67d0c25ec8d6e18926733034064c4b2bb56a0f0874d0d31a756dc3b9e17b6f0e"
+      },
+      {
+        "path": "liu-ot06.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot06.html",
+        "characters": 4683,
+        "sha256": "372bca6c71adf68d655a3fc2e2e627f9192a6dae055846c7ef84d7acf0fcf645"
+      },
+      {
+        "path": "liu-ot07.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot07.html",
+        "characters": 4517,
+        "sha256": "66d83f799dccef5a9deeacc1758e18c58c4f8d1ca070d44cb7769fa28c6b738c"
+      },
+      {
+        "path": "liu-ot08.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot08.html",
+        "characters": 4750,
+        "sha256": "5926e761c97de07d34fe5e225df6b46a5dec8ba2e4c670460875d7f383433e4a"
+      },
+      {
+        "path": "liu-ot09.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot09.html",
+        "characters": 3963,
+        "sha256": "0706acf7bfb4841eca7caf450cd7838a84329f6cddfafbd9a0f28cf3d1bfbdb5"
+      },
+      {
+        "path": "liu-ot10.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot10.html",
+        "characters": 4000,
+        "sha256": "56872dd83668d6bc35ec281d9762eebe4744a72c13ae68930785938b7b553b48"
+      },
+      {
+        "path": "liu-ot11.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot11.html",
+        "characters": 5211,
+        "sha256": "c91f86a6aa0f408eca9ae7c54e3e347016106ac8b6cd7ce3a92961dec46d9b12"
+      },
+      {
+        "path": "liu-ot12.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot12.html",
+        "characters": 5081,
+        "sha256": "0fc13d989281ef216240e2bcd073180b4141752674e9f13a5873e074631777b0"
+      },
+      {
+        "path": "liu-ot13.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot13.html",
+        "characters": 3387,
+        "sha256": "82e1699f9a18bd40ff01bdc5628c59c15dd01d9a6b939002274c4d08a5e4f763"
+      },
+      {
+        "path": "liu-ot14.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot14.html",
+        "characters": 4061,
+        "sha256": "47a932b6c70e3d0ce106f978a4c64c928d7b16ad5b8bbb262baedd2a069df987"
+      },
+      {
+        "path": "liu-ot15.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot15.html",
+        "characters": 4229,
+        "sha256": "77c2bb22ffe50cd01b584d842308388eecb08c364402f98d473a65b717be70e8"
+      },
+      {
+        "path": "liu-ot16.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot16.html",
+        "characters": 4287,
+        "sha256": "333f1a2a107d7157a3c3e042e779065a3905f27ce7ffe3fa84bcae62f1a2bd72"
+      },
+      {
+        "path": "liu-ot17.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot17.html",
+        "characters": 3602,
+        "sha256": "3ff803c69e887d07c98a596051bb2110b546b1097da3a3495fd66591cb30410e"
+      },
+      {
+        "path": "liu-ot18.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot18.html",
+        "characters": 3661,
+        "sha256": "40fbfd67fcd3ba936769dbefef45b967ed7738e93b50f920ab5fe1955a6929b7"
+      },
+      {
+        "path": "liu-ot19.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot19.html",
+        "characters": 5132,
+        "sha256": "923d923ce67b4ac03c30fbee241cb28c78df474337811f7a33c1e66630f6927e"
+      },
+      {
+        "path": "liu-ot20.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot20.html",
+        "characters": 3660,
+        "sha256": "4cc71b0d4df6d21491620fef9c99b6496d02fe0647a96db9c42c576f720f09c0"
+      },
+      {
+        "path": "liu-ot21.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot21.html",
+        "characters": 3693,
+        "sha256": "68d118271956a9b3946b4a647a78a22c581b63a304069464232248f735bb1c9b"
+      },
+      {
+        "path": "liu-ot22.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot22.html",
+        "characters": 3373,
+        "sha256": "694c6c795585af8e76876cebed4c2f59303b70746c02ba401955c66eb8f7abc0"
+      },
+      {
+        "path": "liu-ot23.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot23.html",
+        "characters": 3981,
+        "sha256": "c618144b6c71beabf71400cf7165e76e1c256380fb90cd8e52802715242a59ae"
+      },
+      {
+        "path": "liu-ot24.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot24.html",
+        "characters": 4079,
+        "sha256": "b2af9ae503bf21dad85c03c76c9aae19608bc9421777974da24e29071794841e"
+      },
+      {
+        "path": "liu-ot25.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot25.html",
+        "characters": 4737,
+        "sha256": "3175bc95f64944bde8040fd989dcea8e74136e67f4bd53049e7591e6686a8e45"
+      },
+      {
+        "path": "liu-ot26.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot26.html",
+        "characters": 4437,
+        "sha256": "55cc0587547710286b2b051755d56928b7e636f83db964a19471f3f23f63c4ad"
+      },
+      {
+        "path": "liu-ot27.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot27.html",
+        "characters": 4390,
+        "sha256": "045160b658c3e17b3a5fe4271500628608d2c72b6045cd5e47f4905c8b6dc775"
+      },
+      {
+        "path": "liu-ot28.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot28.html",
+        "characters": 4609,
+        "sha256": "ea3649fa2bdf9857b5dcde6e5863770b931f0032751ba5dce9e6a61a7fd68d8a"
+      },
+      {
+        "path": "liu-ot29.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot29.html",
+        "characters": 5802,
+        "sha256": "fa61ae667829d3ea8c567cbde9624acda48d306cccb4c0e0770135cbe4cf817a"
+      },
+      {
+        "path": "liu-ot30.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot30.html",
+        "characters": 4183,
+        "sha256": "c86b00f7ee6218b089cc711ebd190f53626e5ac44dfcbce065c198b2dcffcd14"
+      },
+      {
+        "path": "liu-ot31.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot31.html",
+        "characters": 4050,
+        "sha256": "b0959312e2c44e0dd28991faf3c1967e6909743a9135dd9da7882b255af83f5b"
+      },
+      {
+        "path": "liu-ot32.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot32.html",
+        "characters": 4351,
+        "sha256": "871b4427766b8f0409fea2b86c48b8c9abb6aa64a0827c8503c63248307bdcfb"
+      },
+      {
+        "path": "liu-ot33.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot33.html",
+        "characters": 3917,
+        "sha256": "df21b2fb6de9bca15d4697f88bd0c5ab2a883e1360c8f51da610e5d015f4d79d"
+      },
+      {
+        "path": "liu-ot34.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot34.html",
+        "characters": 4481,
+        "sha256": "b2522ce228da4ee6976a2277d88d1dbb44cf63483f0a9b86aa6071f53344d99c"
+      },
+      {
+        "path": "liu-ot35.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot35.html",
+        "characters": 4522,
+        "sha256": "129108a05de92728911245f3857cc98d21d3887f6325f8532e046a157a1ed79f"
+      },
+      {
+        "path": "liu-ot36.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot36.html",
+        "characters": 4239,
+        "sha256": "182ad2562b8d72167e0dbbffb9215f0ea7ea0e377733a3ee902aa0343ceb7327"
+      },
+      {
+        "path": "liu-ot37.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot37.html",
+        "characters": 3977,
+        "sha256": "e6633b721d0b5d3f1630a5386ab101e0aae411da16d75613e7b1fbbd4ee76dae"
+      },
+      {
+        "path": "liu-ot38.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot38.html",
+        "characters": 4326,
+        "sha256": "528ac7598a2e03dad4807ae2049b4492edd8a6158a8216a8ccb795e7bb74d67c"
+      },
+      {
+        "path": "liu-ot39.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot39.html",
+        "characters": 4586,
+        "sha256": "68ef8a4c80dc6ac484711d0f7c8c6214f334ad2244bd3c87db963fabc2bfd920"
+      },
+      {
+        "path": "liu-ot40.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot40.html",
+        "characters": 4985,
+        "sha256": "af37bd1299743390c7a624bf327069aa37888e91f2ce479b9c42a0316cdc3e2d"
+      },
+      {
+        "path": "liu-ot41.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-ot41.html",
+        "characters": 5183,
+        "sha256": "278a518a8b592c2e0c7aba239bb85f15a408e8a67feef2668938383b8604b804"
+      },
+      {
+        "path": "liu-pre.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu-pre.html",
+        "characters": 1975,
+        "sha256": "9264922433cb5cec1d7bd02f022cf63ad8c3e6d6ce39959eea71b7ed9db0ec27"
+      },
+      {
+        "path": "liu.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/liu.html",
+        "characters": 6386,
+        "sha256": "1abdd25785ef846ea14868187e61a450bbfce34919c792a54a489892a8808ab8"
+      },
+      {
+        "path": "memory.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/memory.html",
+        "characters": 12743,
+        "sha256": "f1e45a2c02bdb46fd786a7ec5213dfbc6f4ce6adb6108c299c78d7ae6f7b7b66"
+      },
+      {
+        "path": "nt.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/nt.html",
+        "characters": 32,
+        "sha256": "52452c02735ecff39621f2909b37abed37b38d68dd1f17874694f57d78fdd6d2"
+      },
+      {
+        "path": "ot.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/ot.html",
+        "characters": 32,
+        "sha256": "eb69a259f3be89b2ad3a160faef30d0eab0c8cac92c4da0e8a182ce0373718b5"
+      },
+      {
+        "path": "overview.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/overview.html",
+        "characters": 5482,
+        "sha256": "8fc5da8c0609149bdd8faabe067e7d1fe84e73218e477f646f899bf48505b980"
+      },
+      {
+        "path": "panorama.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/panorama.html",
+        "characters": 8571,
+        "sha256": "c4c027e7db62b8d6339736149931e7733467177e0a0163675f02f6005100e80b"
+      },
+      {
+        "path": "pentateuch.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/pentateuch.html",
+        "characters": 8818,
+        "sha256": "4f1b2bda87ea082785ce34f0a684c63af87c1026d72def6e76dda51d67baa272"
+      },
+      {
+        "path": "poetry.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/poetry.html",
+        "characters": 7702,
+        "sha256": "d5c8567216b0acf22d765167cf62b91d32617639bacaaef726ddd1f773f6abe7"
+      },
+      {
+        "path": "prophets.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/prophets.html",
+        "characters": 11375,
+        "sha256": "111711de66d161c4990f09097c8f6ac99d4c6374942188bebf278af3d634d7cf"
+      },
+      {
+        "path": "sources.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/sources.html",
+        "characters": 5030,
+        "sha256": "933d2ea41e7cda54c02085b1f3e244762c625fe92f7ed30c5dc618c6e262c8a8"
+      },
+      {
+        "path": "stats.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/stats.html",
+        "characters": 6998,
+        "sha256": "c2765837a4b54d6864ce03a42fd4f22b4499fd4fe31a74696d254fd32b3904a7"
+      },
+      {
+        "path": "story.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/story.html",
+        "characters": 7766,
+        "sha256": "0261168753c87a15fb162a19a7dab3bb45b655c2c5ce699288a42292f4b15b43"
+      },
+      {
+        "path": "timeline.html",
+        "url": "https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/timeline.html",
+        "characters": 12757,
+        "sha256": "eab6f445da11897b4a339d34bc01dfdd88ac35cb0e11116357f9a2c8d94c9caa"
+      }
+    ]
+  }
+}

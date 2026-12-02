@@ -77,3 +77,5 @@ def enhance(out):
     improve(out)
     from redesign_v15 import redesign
     redesign(out)
+    from edition_v16 import enhance as edition_sixteen
+    edition_sixteen(out)

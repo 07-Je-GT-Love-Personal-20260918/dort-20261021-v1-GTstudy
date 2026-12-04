@@ -1,0 +1,582 @@
+{
+  "version": "2.0.0",
+  "date": "2026-12-04",
+  "authentication": "none",
+  "line_endings": "CRLF normalized to LF; no other normalization",
+  "checks": 81,
+  "passed": 81,
+  "sites": {
+    "GitHub Pages": "https://07-je-gt-love-personal-20260918.github.io/dort-20261021-v1-GTstudy/",
+    "Surge": "https://dort-20261204-v2-0-gtstudy.surge.sh/",
+    "Vercel": "https://dort-20261204-v2-0-gtstudy.vercel.app/"
+  },
+  "results": [
+    {
+      "platform": "GitHub Pages",
+      "file": "apostles.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "04075f031fc540e0d5bec033baf3c3ea89a543002f7eb21013ed7df71542177b"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "athanasian.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "dedde3d8248d51132ef5c09d905d5beaaf6b63ff38de557af02e2bc7430f9dd3"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "atlas.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "b093e264af500408de4ba748ed093f6edc030da01af9213de11c9332024d04d4"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "belgic.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "41de51ef56a79c1e52bd62b17384331eb0ca016069ed37983371e2664acafad7"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "conversion.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "c93a3d81405b0aab369fd6be8c6761a6651f6a29e525171496a8a0a0c3ce24f2"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "discernment.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "5f414d7093853217bbcc6a0bb22045b9c85a36e4524a74fabbee1b694ed42748"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "dort.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "32ed0e7cfe9bb6c09e769b5f13335ba7484c0e6e6531dee0ec579589d7f3114e"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "election.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "b85403031e9ec997e5d7eed530538aaee0721cbc27f8f74369ba588de77359c6"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "essentials.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "5c9d35ee719ade3da595c47f0c1a59fe4104be0d74c57d18066979a9f0fdb6ba"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "foundations.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "d197f1097f03a6ca57e5aeb7af2be9fdbe255543402f517107fc5716b116b2ed"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "heidelberg.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "c0c48a09d7260179d3eac9f861884063d8c29d083e3a89a8328efa026de6b5d2"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "history.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "747a90f7a67b7ff00eb4f69940be99197e693558288e73570808854616552887"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "index.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "3ca04aaa8434ba9e4f708086fe2043cf5c3432cc458fd16554f854bc8622ea9c"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "lab.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "6a4eb7fe3284d3a120d796db3a39a9499dbc56598d3a3a050183064eaef597a6"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "nicene.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "8272adf2f66ebedb9599f68cfd08b7f49ff7ed329eac09afd8bbb5fb893d5e26"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "perseverance.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "8487ebf5c512aefe0c9dfdef6a6f59dfdbead95d895e0e25ae7928a07cfb4d45"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "practice.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "3b78d49660159735d8aa3facac7cf51e8bcada9b9c9fa65a10668c5aa1040c51"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "redemption.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "f9aac94f855615ae642c91123ad6e941107e9deb8576d00ef40390b831de510c"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "site-v2.css",
+      "status": 200,
+      "matches": true,
+      "sha256": "b58eb454a3a0db054208c69ca3359c980e33c175b9e19dc2eff8fa8df14c40ac"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "site-v2.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "ea4bd5426c76baed755e94609decfb21fc3d1f90a84648ff837d468313dc126b"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "study-v2.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "2182ff0d1d15fd37606b8034a0582cf008d46ca9d79f53d07075e2dafd100965"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "study.css",
+      "status": 200,
+      "matches": true,
+      "sha256": "ae1a38c04047723cb129c021f6751010424da39089b40bd07364bba9c34b17f9"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "scripture.css",
+      "status": 200,
+      "matches": true,
+      "sha256": "e8fd6afd88d4dbf13cff34cb221df712c3c3dfee9ed23aca2510b3474d6b71af"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "scripture.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "a74b018e9806030ba8305e7f2989219691308255a28d03cf8fce76ef6aba6535"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "maps.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "430e96acd3fc247a333ec4460eda1e79c8359bac7ccbeab6c3d54404e022bb06"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "reader.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "4986d4dde4d7a43b472716e45558880ee0dbce2306a62e71173fa33803f4d7ef"
+    },
+    {
+      "platform": "GitHub Pages",
+      "file": "dort-film.mp4",
+      "status": 200,
+      "matches": true,
+      "sha256": "aa7cf628521867c97a6fe546f9d78e0c1e51f7c777ac5b1e910ee73a29be0439"
+    },
+    {
+      "platform": "Surge",
+      "file": "apostles.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "04075f031fc540e0d5bec033baf3c3ea89a543002f7eb21013ed7df71542177b"
+    },
+    {
+      "platform": "Surge",
+      "file": "athanasian.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "dedde3d8248d51132ef5c09d905d5beaaf6b63ff38de557af02e2bc7430f9dd3"
+    },
+    {
+      "platform": "Surge",
+      "file": "atlas.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "b093e264af500408de4ba748ed093f6edc030da01af9213de11c9332024d04d4"
+    },
+    {
+      "platform": "Surge",
+      "file": "belgic.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "41de51ef56a79c1e52bd62b17384331eb0ca016069ed37983371e2664acafad7"
+    },
+    {
+      "platform": "Surge",
+      "file": "conversion.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "c93a3d81405b0aab369fd6be8c6761a6651f6a29e525171496a8a0a0c3ce24f2"
+    },
+    {
+      "platform": "Surge",
+      "file": "discernment.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "5f414d7093853217bbcc6a0bb22045b9c85a36e4524a74fabbee1b694ed42748"
+    },
+    {
+      "platform": "Surge",
+      "file": "dort.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "32ed0e7cfe9bb6c09e769b5f13335ba7484c0e6e6531dee0ec579589d7f3114e"
+    },
+    {
+      "platform": "Surge",
+      "file": "election.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "b85403031e9ec997e5d7eed530538aaee0721cbc27f8f74369ba588de77359c6"
+    },
+    {
+      "platform": "Surge",
+      "file": "essentials.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "5c9d35ee719ade3da595c47f0c1a59fe4104be0d74c57d18066979a9f0fdb6ba"
+    },
+    {
+      "platform": "Surge",
+      "file": "foundations.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "d197f1097f03a6ca57e5aeb7af2be9fdbe255543402f517107fc5716b116b2ed"
+    },
+    {
+      "platform": "Surge",
+      "file": "heidelberg.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "c0c48a09d7260179d3eac9f861884063d8c29d083e3a89a8328efa026de6b5d2"
+    },
+    {
+      "platform": "Surge",
+      "file": "history.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "747a90f7a67b7ff00eb4f69940be99197e693558288e73570808854616552887"
+    },
+    {
+      "platform": "Surge",
+      "file": "index.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "3ca04aaa8434ba9e4f708086fe2043cf5c3432cc458fd16554f854bc8622ea9c"
+    },
+    {
+      "platform": "Surge",
+      "file": "lab.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "6a4eb7fe3284d3a120d796db3a39a9499dbc56598d3a3a050183064eaef597a6"
+    },
+    {
+      "platform": "Surge",
+      "file": "nicene.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "8272adf2f66ebedb9599f68cfd08b7f49ff7ed329eac09afd8bbb5fb893d5e26"
+    },
+    {
+      "platform": "Surge",
+      "file": "perseverance.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "8487ebf5c512aefe0c9dfdef6a6f59dfdbead95d895e0e25ae7928a07cfb4d45"
+    },
+    {
+      "platform": "Surge",
+      "file": "practice.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "3b78d49660159735d8aa3facac7cf51e8bcada9b9c9fa65a10668c5aa1040c51"
+    },
+    {
+      "platform": "Surge",
+      "file": "redemption.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "f9aac94f855615ae642c91123ad6e941107e9deb8576d00ef40390b831de510c"
+    },
+    {
+      "platform": "Surge",
+      "file": "site-v2.css",
+      "status": 200,
+      "matches": true,
+      "sha256": "b58eb454a3a0db054208c69ca3359c980e33c175b9e19dc2eff8fa8df14c40ac"
+    },
+    {
+      "platform": "Surge",
+      "file": "site-v2.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "ea4bd5426c76baed755e94609decfb21fc3d1f90a84648ff837d468313dc126b"
+    },
+    {
+      "platform": "Surge",
+      "file": "study-v2.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "2182ff0d1d15fd37606b8034a0582cf008d46ca9d79f53d07075e2dafd100965"
+    },
+    {
+      "platform": "Surge",
+      "file": "study.css",
+      "status": 200,
+      "matches": true,
+      "sha256": "ae1a38c04047723cb129c021f6751010424da39089b40bd07364bba9c34b17f9"
+    },
+    {
+      "platform": "Surge",
+      "file": "scripture.css",
+      "status": 200,
+      "matches": true,
+      "sha256": "e8fd6afd88d4dbf13cff34cb221df712c3c3dfee9ed23aca2510b3474d6b71af"
+    },
+    {
+      "platform": "Surge",
+      "file": "scripture.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "a74b018e9806030ba8305e7f2989219691308255a28d03cf8fce76ef6aba6535"
+    },
+    {
+      "platform": "Surge",
+      "file": "maps.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "430e96acd3fc247a333ec4460eda1e79c8359bac7ccbeab6c3d54404e022bb06"
+    },
+    {
+      "platform": "Surge",
+      "file": "reader.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "4986d4dde4d7a43b472716e45558880ee0dbce2306a62e71173fa33803f4d7ef"
+    },
+    {
+      "platform": "Surge",
+      "file": "dort-film.mp4",
+      "status": 200,
+      "matches": true,
+      "sha256": "aa7cf628521867c97a6fe546f9d78e0c1e51f7c777ac5b1e910ee73a29be0439"
+    },
+    {
+      "platform": "Vercel",
+      "file": "apostles.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "04075f031fc540e0d5bec033baf3c3ea89a543002f7eb21013ed7df71542177b"
+    },
+    {
+      "platform": "Vercel",
+      "file": "athanasian.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "dedde3d8248d51132ef5c09d905d5beaaf6b63ff38de557af02e2bc7430f9dd3"
+    },
+    {
+      "platform": "Vercel",
+      "file": "atlas.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "b093e264af500408de4ba748ed093f6edc030da01af9213de11c9332024d04d4"
+    },
+    {
+      "platform": "Vercel",
+      "file": "belgic.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "41de51ef56a79c1e52bd62b17384331eb0ca016069ed37983371e2664acafad7"
+    },
+    {
+      "platform": "Vercel",
+      "file": "conversion.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "c93a3d81405b0aab369fd6be8c6761a6651f6a29e525171496a8a0a0c3ce24f2"
+    },
+    {
+      "platform": "Vercel",
+      "file": "discernment.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "5f414d7093853217bbcc6a0bb22045b9c85a36e4524a74fabbee1b694ed42748"
+    },
+    {
+      "platform": "Vercel",
+      "file": "dort.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "32ed0e7cfe9bb6c09e769b5f13335ba7484c0e6e6531dee0ec579589d7f3114e"
+    },
+    {
+      "platform": "Vercel",
+      "file": "election.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "b85403031e9ec997e5d7eed530538aaee0721cbc27f8f74369ba588de77359c6"
+    },
+    {
+      "platform": "Vercel",
+      "file": "essentials.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "5c9d35ee719ade3da595c47f0c1a59fe4104be0d74c57d18066979a9f0fdb6ba"
+    },
+    {
+      "platform": "Vercel",
+      "file": "foundations.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "d197f1097f03a6ca57e5aeb7af2be9fdbe255543402f517107fc5716b116b2ed"
+    },
+    {
+      "platform": "Vercel",
+      "file": "heidelberg.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "c0c48a09d7260179d3eac9f861884063d8c29d083e3a89a8328efa026de6b5d2"
+    },
+    {
+      "platform": "Vercel",
+      "file": "history.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "747a90f7a67b7ff00eb4f69940be99197e693558288e73570808854616552887"
+    },
+    {
+      "platform": "Vercel",
+      "file": "index.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "3ca04aaa8434ba9e4f708086fe2043cf5c3432cc458fd16554f854bc8622ea9c"
+    },
+    {
+      "platform": "Vercel",
+      "file": "lab.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "6a4eb7fe3284d3a120d796db3a39a9499dbc56598d3a3a050183064eaef597a6"
+    },
+    {
+      "platform": "Vercel",
+      "file": "nicene.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "8272adf2f66ebedb9599f68cfd08b7f49ff7ed329eac09afd8bbb5fb893d5e26"
+    },
+    {
+      "platform": "Vercel",
+      "file": "perseverance.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "8487ebf5c512aefe0c9dfdef6a6f59dfdbead95d895e0e25ae7928a07cfb4d45"
+    },
+    {
+      "platform": "Vercel",
+      "file": "practice.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "3b78d49660159735d8aa3facac7cf51e8bcada9b9c9fa65a10668c5aa1040c51"
+    },
+    {
+      "platform": "Vercel",
+      "file": "redemption.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "f9aac94f855615ae642c91123ad6e941107e9deb8576d00ef40390b831de510c"
+    },
+    {
+      "platform": "Vercel",
+      "file": "site-v2.css",
+      "status": 200,
+      "matches": true,
+      "sha256": "b58eb454a3a0db054208c69ca3359c980e33c175b9e19dc2eff8fa8df14c40ac"
+    },
+    {
+      "platform": "Vercel",
+      "file": "site-v2.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "ea4bd5426c76baed755e94609decfb21fc3d1f90a84648ff837d468313dc126b"
+    },
+    {
+      "platform": "Vercel",
+      "file": "study-v2.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "2182ff0d1d15fd37606b8034a0582cf008d46ca9d79f53d07075e2dafd100965"
+    },
+    {
+      "platform": "Vercel",
+      "file": "study.css",
+      "status": 200,
+      "matches": true,
+      "sha256": "ae1a38c04047723cb129c021f6751010424da39089b40bd07364bba9c34b17f9"
+    },
+    {
+      "platform": "Vercel",
+      "file": "scripture.css",
+      "status": 200,
+      "matches": true,
+      "sha256": "e8fd6afd88d4dbf13cff34cb221df712c3c3dfee9ed23aca2510b3474d6b71af"
+    },
+    {
+      "platform": "Vercel",
+      "file": "scripture.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "a74b018e9806030ba8305e7f2989219691308255a28d03cf8fce76ef6aba6535"
+    },
+    {
+      "platform": "Vercel",
+      "file": "maps.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "430e96acd3fc247a333ec4460eda1e79c8359bac7ccbeab6c3d54404e022bb06"
+    },
+    {
+      "platform": "Vercel",
+      "file": "reader.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "4986d4dde4d7a43b472716e45558880ee0dbce2306a62e71173fa33803f4d7ef"
+    },
+    {
+      "platform": "Vercel",
+      "file": "dort-film.mp4",
+      "status": 200,
+      "matches": true,
+      "sha256": "aa7cf628521867c97a6fe546f9d78e0c1e51f7c777ac5b1e910ee73a29be0439"
+    }
+  ]
+}

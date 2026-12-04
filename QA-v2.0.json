@@ -1,0 +1,58 @@
+{
+  "version": "2.0.0",
+  "date": "2026-12-04",
+  "timezone": "Asia/Taipei",
+  "pages": 18,
+  "iframe_viewports": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "layout_cases": 72,
+  "document_horizontal_overflow": 0,
+  "note": "Widths tested in same-origin browser frames because viewport override did not take effect. This verifies responsive CSS, not physical device hardware performance.",
+  "source_panels": [
+    {
+      "page": "election",
+      "expanded": 27,
+      "closed_remaining": 0
+    },
+    {
+      "page": "redemption",
+      "expanded": 16,
+      "closed_remaining": 0
+    },
+    {
+      "page": "conversion",
+      "expanded": 26,
+      "closed_remaining": 0
+    },
+    {
+      "page": "perseverance",
+      "expanded": 24,
+      "closed_remaining": 0
+    }
+  ],
+  "interactions_verified": [
+    "five memory views",
+    "reveal memory item",
+    "directory open/close",
+    "directory expand/filter",
+    "scripture click open and same reference click close",
+    "reader mask",
+    "reader font size",
+    "map concept node",
+    "Esri imagery loaded"
+  ],
+  "canonical_entries": 155,
+  "full_text_containers": 214,
+  "rejection_panels": 34,
+  "preserved_prose_nodes": 781,
+  "legacy_flashcards": 12,
+  "limitations": [
+    "Other map providers retain fallback options but were not all network-loaded in this release.",
+    "Speech synthesis depends on device voices; playback quality was not benchmarked.",
+    "No hardware frame-rate benchmark performed."
+  ]
+}

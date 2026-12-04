@@ -117,4 +117,6 @@ template='''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta 
 (OUT/'index.html').write_text(template.replace('__NAV__',nav).replace('__BODY__',body),encoding='utf8')
 from enhancements import enhance
 enhance(OUT)
+from site_v2 import rebuild
+rebuild(OUT)
 print(json.dumps({'articles':59,'errors':34,'reader_pages':6,'sections':len(sections),'characters':len(body),'commentary_ready':bool(notes)},ensure_ascii=False))

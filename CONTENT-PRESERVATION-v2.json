@@ -1,0 +1,55 @@
+{
+  "source": "v1.6.0-20261202",
+  "primary_subject": "多特信经",
+  "section_routes": {
+    "foundations": [
+      "vision",
+      "covenant"
+    ],
+    "history": [
+      "history",
+      "story"
+    ],
+    "election": [
+      "head-I"
+    ],
+    "redemption": [
+      "head-II"
+    ],
+    "conversion": [
+      "head-IIIIV"
+    ],
+    "perseverance": [
+      "head-V",
+      "conclusion"
+    ],
+    "discernment": [
+      "architecture",
+      "difficulties",
+      "compare",
+      "library"
+    ],
+    "practice": [
+      "memory",
+      "practice"
+    ]
+  },
+  "canonical_panels_by_section": {
+    "vision": 0,
+    "covenant": 0,
+    "history": 0,
+    "story": 0,
+    "head-I": 27,
+    "head-II": 16,
+    "head-IIIIV": 26,
+    "head-V": 24,
+    "conclusion": 0,
+    "architecture": 0,
+    "difficulties": 0,
+    "compare": 0,
+    "library": 0,
+    "memory": 0,
+    "practice": 0
+  },
+  "pages": 18
+}

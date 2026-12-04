@@ -88,8 +88,7 @@ def rebuild(out):
  if not old['atlas'].select_one('#live-map'):
   bodies['atlas']=str(geo)+bodies['atlas']
  bodies['index']=portal(source)
- flash=re.search(r'const flash=(\[.*?\]);let fi=',(out/'app.js').read_text(encoding='utf8'),re.S)
- if flash:bodies['practice']+='<script type="application/json" id="legacy-flashcards">'+json.dumps(ast.literal_eval(flash[1]),ensure_ascii=False)+'</script>'
+ bodies['practice']+='<script type="application/json" id="legacy-flashcards">'+(ROOT/'memory-cards.json').read_text(encoding='utf8')+'</script>'
  source_notes=str(source.find(id='sources'))
  allpages=PAGES+[(s,t,'book') for s,t in READERS]
  for slug,title,kind in allpages:
